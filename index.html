@@ -16,10 +16,19 @@ canvas{display:block}
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
 </head><body>
 <div id="ui">
- <div id="lobby"><h1>✨ GAME KITA ✨</h1><div style="font-size:80px">🧑‍🎤👩‍🎤</div>
- <div><button onclick="start('cowok')">Main Cowok</button><button onclick="start('cewek')">Main Cewek</button></div>
- <div><button onclick="gacha(1)">Peti 1: 100💎</button><button onclick="gacha(5)">500💎 x5</button>
- <button onclick="alert('Peti 2 belum dibuka 😈')">Peti 2 ???</button></div></div>
+ <div id="lobby"><h1>✨ SKY LOBBY ✨</h1>
+<div style="font-size:90px">🏰</div>
+<div>PARTY, pilih hero dulu</div>
+<div><button onclick="pilih('cowok',this)">🖤❤️ Kael Ren</button>
+<button onclick="pilih('cewek',this)">💙✨ Lyra Serena</button></div>
+<br>
+<button onclick="masuk()" style="font-size:20px;padding:14px 36px;border-radius:30px;background:#00cfff;color:white;border:0;box-shadow:0 0 20px #00cfff">ENTER WORLD</button>
+</div>
+<script>
+let hero='cowok';
+function pilih(h,b){hero=h;document.querySelectorAll('#lobby button').forEach(x=>x.style.outline='');b.style.outline='3px solid gold';}
+function masuk(){start(hero);}
+</script>
  <div id="hud">💎 <span id="crystal">500</span> | 🪙 <span id="gold">0</span> | ⚔️ Lv.<span id="sword">1</span><br><span id="msg">Selamat datang!</span></div>
  <div id="joy"><div id="stick"></div></div>
  <div id="actions"><button onclick="attack()">⚔️ Serang</button><br>
