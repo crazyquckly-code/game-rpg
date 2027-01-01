@@ -15,14 +15,17 @@ canvas{display:block}
 </style>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
 </head><body>
-<div id="ui">
- <div id="lobby"><h1>✨ SKY LOBBY ✨</h1>
-<div style="font-size:90px">🏰</div>
-<div>PARTY, pilih hero dulu</div>
-<div><button onclick="pilih('cowok',this)">🖤❤️ Kael Ren</button>
-<button onclick="pilih('cewek',this)">💙✨ Lyra Serena</button></div>
-<br>
-<button onclick="masuk()" style="font-size:20px;padding:14px 36px;border-radius:30px;background:#00cfff;color:white;border:0;box-shadow:0 0 20px #00cfff">ENTER WORLD</button>
+<div id="ui"><div id="lobby">
+  <img id="lobbyBg" src="lobby.png">
+  <img id="heroImg" src="hero.png">
+  <img id="petImg" src="pet.png">
+</div>
+<style>
+#lobby{position:fixed;inset:0;overflow:hidden;background:#000}
+#lobbyBg{width:100%;height:100%;object-fit:cover}
+#heroImg{position:absolute;left:50%;bottom:8%;height:72%;transform:translateX(-50%)}
+#petImg{position:absolute;left:63%;bottom:10%;height:28%}
+</style>
 </div>
 <script>
 let hero='cowok';
